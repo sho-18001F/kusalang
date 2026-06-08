@@ -1,20 +1,17 @@
 package io.github.gt86love;
 
-import java.awt.Color;
-import java.awt.Dimension;
+
 import java.awt.Graphics;
 import java.nio.file.Files;
 import java.nio.file.Paths;
 import java.nio.file.StandardOpenOption;
 import java.util.ArrayList;
 import java.util.List;
-import javax.swing.JFrame;
-import javax.swing.JPanel;
+
 
 public class Builtin {
 
 
-    private interface Shape { void draw(Graphics g); }
 
     public static boolean isBuiltin(String name) {
         return switch (name) {
