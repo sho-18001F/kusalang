@@ -12,27 +12,7 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 
 public class Builtin {
-    private static JFrame currentFrame = null;
-    private static DrawPanel drawPanel = null;
 
-    private static class DrawPanel extends JPanel {
-        private final List<Shape> shapes = new ArrayList<>();
-        public DrawPanel() {
-            setPreferredSize(new Dimension(400, 250));
-            setBackground(Color.LIGHT_GRAY);
-        }
-        public void clearCanvas(Color c) {
-            shapes.clear(); setBackground(c); repaint();
-        }
-        public void addShape(Shape s) {
-            shapes.add(s); repaint();
-        }
-        @Override
-        protected void paintComponent(Graphics g) {
-            super.paintComponent(g);
-            for (Shape s : shapes) s.draw(g);
-        }
-    }
 
     private interface Shape { void draw(Graphics g); }
 
@@ -48,7 +28,7 @@ public class Builtin {
     public static void execute(String name) {
         switch (name) {
             case "puts"       -> Puts();
-
+            case "iiyokoiyo"        -> Iiyokoiyo();
             case "kusa_print" -> KusaPrint();
             case "clear"      -> Clear();
             case "input"      -> Input();
@@ -61,7 +41,7 @@ public class Builtin {
             case "str"        -> Str();
             case "int"        -> Int();
             case "exit"       -> System.exit(0);
-            default           -> System.out.println("[Error] 未実装関数: " + name);
+            default           -> System.out.println("[Error] 未実装関数ｗｗｗｗｗ: " + name);
         }
     }
 
@@ -71,7 +51,11 @@ public class Builtin {
             System.out.println(v.toString());
         }
     }
+    private static void Iiyokoiyo() {
 
+        System.out.println("1145141919810!!");
+
+    }
 
     private static void KusaPrint() { System.out.println("ｗｗｗｗｗｗｗｗｗｗｗｗ"); }
 
